@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Royal Orchid &amp; Regenta Hotels</title>
+  <meta name="description" content="Explore Royal Orchid and Regenta destinations across North, South, East and West India, Nepal and Sri Lanka.">
+  <link rel="canonical" href="https://www.royalorchidhotels.com/destinations">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Destinations | Royal Orchid &amp; Regenta Hotels">
+  <meta property="og:description" content="Explore 82 destinations across India, Nepal and Sri Lanka.">
+  <meta property="og:image" content="assets/img/editorial/hero-vadodara-palace.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body data-page="destinations">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="media"><img src="" data-img="destinationsHero" alt="Laxminarayan Palace Resort illuminated at twilight, Vadodara" fetchpriority="high"></div>
+      <div class="container-xxl page-hero-inner">
+        <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Destinations</li></ol>
+        <span class="eyebrow">85+ locations &middot; 3 countries</span>
+        <h1>Where we call <em>home</em>.</h1>
+        <p class="lead-hero">Filter destinations by region or travel purpose, or browse our complete A to Z city index below.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-xxl">
+        <div class="explorer">
+          <aside class="filter-panel" aria-label="Filter destinations">
+            <div class="filter-panel-head">
+              <h2>Filter</h2>
+              <button type="button" class="link-btn text-orchid small fw-semibold" id="destResetBtn" hidden>Reset all</button>
+            </div>
+            <div class="filter-bar">
+              <div class="search-input">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input type="search" class="form-control" id="destSearch" placeholder="City, state or experience" aria-label="Search destinations">
+              </div>
+              <div>
+                <div class="filter-label">Region</div>
+                <div class="chip-row" id="regionChips"></div>
+              </div>
+              <div>
+                <div class="filter-label">Experience</div>
+                <div class="chip-row" id="typeChips"></div>
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <p class="result-count" id="destCount" aria-live="polite"></p>
+            <div class="dest-grid" id="destGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="city-index">
+      <div class="container-xxl">
+        <div class="section-head d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3">
+          <div>
+            <span class="eyebrow">A to Z directory</span>
+            <h2 class="section-title">All 82 cities</h2>
+          </div>
+          <p class="lead-muted mb-0">Cities marked &#10022; include a curated destination guide alongside local hotels.</p>
+        </div>
+        <div class="city-index" id="cityIndex"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/hotels-index.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

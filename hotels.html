@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotels &amp; Resorts | Royal Orchid &amp; Regenta Hotels</title>
+  <meta name="description"
+    content="Search Royal Orchid, Regenta, Iconiqa and Crestoria hotels and resorts by city, brand, region and experience.">
+  <link rel="canonical" href="https://www.royalorchidhotels.com/hotels">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hotels &amp; Resorts | Royal Orchid &amp; Regenta Hotels">
+  <meta property="og:description" content="Search 130+ hotels and resorts across India, Nepal and Sri Lanka.">
+  <meta property="og:image" content="assets/img/editorial/hero-pool-vadodara.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+
+<body data-page="hotels">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="media"><img src="" data-img="hotelsHero" alt="Laxminarayan Palace Resort courtyard pool"
+          fetchpriority="high"></div>
+      <div class="container-xxl page-hero-inner">
+        <ol class="crumbs">
+          <li><a href="index.html">Home</a></li>
+          <li>Hotels</li>
+        </ol>
+        <span class="eyebrow">Hotels &amp; Resorts</span>
+        <h1>Find your <em>kind</em> of stay.</h1>
+        <p class="lead-hero">Search across Royal Orchid, Regenta, Iconiqa and Crestoria by city, brand, region or travel
+          style.</p>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="container-xxl">
+        <div class="row g-2 align-items-center">
+          <div class="col-lg-4">
+            <div class="search-input">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" class="form-control" id="hotelSearch" placeholder="Search hotel, city or address"
+                aria-label="Search hotels">
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select class="form-select" id="brandFilter" aria-label="Filter by brand"></select>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select class="form-select" id="regionFilter" aria-label="Filter by region"></select>
+          </div>
+          <div class="col-6 col-lg-2">
+            <select class="form-select" id="typeFilter" aria-label="Filter by experience"></select>
+          </div>
+          <div class="col-6 col-lg-2 text-lg-end">
+            <button type="button" class="btn btn-ghost-dark w-100" id="resetFilters"><i
+                class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="pb-5">
+      <div class="container-xxl">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+          <p class="result-count mb-0" id="hotelCount" aria-live="polite"></p>
+          <div class="seg" id="statusSeg" role="tablist" aria-label="Hotel status">
+            <button type="button" class="is-active" data-status="all">All</button>
+            <button type="button" data-status="open">Open</button>
+            <button type="button" data-status="new">Newly opened</button>
+            <button type="button" data-status="upcoming">Opening soon</button>
+          </div>
+        </div>
+        <div class="hotel-grid" id="hotelGrid"></div>
+        <div class="load-more-wrap" id="loadMoreWrap" hidden>
+          <button type="button" class="btn btn-ghost-dark btn-lg" id="loadMoreBtn">Load more hotels</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/hotels-live.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Royal Orchid &amp; Regenta Hotels</title>
+  <meta name="description" content="Contact Royal Orchid and Regenta Hotels for reservations, weddings, corporate stays, feedback and partnerships.">
+  <link rel="canonical" href="https://www.royalorchidhotels.com/contact">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Royal Orchid &amp; Regenta Hotels">
+  <meta property="og:description" content="Central reservations, weddings, corporate stays and hotel partnership enquiries.">
+  <meta property="og:image" content="assets/img/editorial/hero-bangalore-hrob.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="media"><img src="" data-img="contactHero" alt="Hotel Royal Orchid Bangalore aerial view" fetchpriority="high"></div>
+      <div class="container-xxl page-hero-inner">
+        <ol class="crumbs"><li><a href="index.html">Home</a></li><li>Contact</li></ol>
+        <span class="eyebrow">We're listening</span>
+        <h1>Let's <em>talk</em>.</h1>
+        <p class="lead-hero">Reservations, weddings, corporate stays, feedback or partnerships—reach our team directly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-xxl">
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-3">
+            <a class="contact-card" href="tel:+917711000222"><i class="bi bi-telephone" aria-hidden="true"></i><span><small>Reservations</small><strong>+91 7711000222</strong><p>Speak with central reservations.</p></span></a>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <a class="contact-card" href="https://reservations.royalorchidhotels.com/" target="_blank" rel="noopener"><i class="bi bi-calendar2-check" aria-hidden="true"></i><span><small>Manage booking</small><strong>Online portal</strong><p>Modify or cancel a booking.</p></span></a>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <a class="contact-card" href="weddings.html#enquire"><i class="bi bi-heart" aria-hidden="true"></i><span><small>Weddings &amp; events</small><strong>Plan with us</strong><p>Venues, banquets and group stays.</p></span></a>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="contact-card"><i class="bi bi-building" aria-hidden="true"></i><span><small>Headquarters</small><strong>Bengaluru</strong><p>Karnataka, India</p></span></div>
+          </div>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <div class="form-card">
+              <span class="eyebrow">Write to us</span>
+              <h2 class="section-title mb-4">Send a message</h2>
+              <form novalidate data-enquiry-form data-success="Thank you for writing in. Our team will respond within one working day.">
+                <div class="row g-3">
+                  <div class="col-md-6 form-floating">
+                    <input type="text" class="form-control" id="cName" placeholder="Name" required>
+                    <label for="cName">Your name</label>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6 form-floating">
+                    <input type="email" class="form-control" id="cEmail" placeholder="Email" required>
+                    <label for="cEmail">Email</label>
+                    <div class="invalid-feedback">Enter a valid email address.</div>
+                  </div>
+                  <div class="col-md-6 form-floating">
+                    <input type="tel" class="form-control" id="cPhone" placeholder="Phone" pattern="[0-9+ ]{10,15}">
+                    <label for="cPhone">Mobile (optional)</label>
+                    <div class="invalid-feedback">Enter a valid mobile number.</div>
+                  </div>
+                  <div class="col-md-6 form-floating">
+                    <select class="form-select" id="cTopic" required>
+                      <option value="">Choose</option>
+                      <option value="booking">Room booking</option>
+                      <option value="wedding">Weddings &amp; events</option>
+                      <option value="corporate">Corporate stays</option>
+                      <option value="feedback">Feedback</option>
+                      <option value="partner">Partner with us</option>
+                      <option value="other">Something else</option>
+                    </select>
+                    <label for="cTopic">Topic</label>
+                    <div class="invalid-feedback">Choose a topic.</div>
+                  </div>
+                  <div class="col-12 form-floating">
+                    <select class="form-select" id="cHotel" data-hotel-options>
+                      <option value="">Not specific to a hotel</option>
+                    </select>
+                    <label for="cHotel">Hotel (optional)</label>
+                  </div>
+                  <div class="col-12 form-floating">
+                    <textarea class="form-control" id="cMsg" placeholder="Message" required minlength="10"></textarea>
+                    <label for="cMsg">Your message</label>
+                    <div class="invalid-feedback">Please write at least 10 characters.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="cConsent" required>
+                      <label class="form-check-label" for="cConsent">I agree to be contacted regarding my enquiry.</label>
+                      <div class="invalid-feedback">Please confirm to continue.</div>
+                    </div>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-orchid btn-lg mt-4">Send message <i class="bi bi-send" aria-hidden="true"></i></button>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <span class="eyebrow">Quick answers</span>
+            <h2 class="section-title mb-4">Frequently asked</h2>
+            <div class="accordion faq" id="contactFaq">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1">How do I change or cancel my booking?</button></h3>
+                <div id="f1" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Use Manage Booking on our reservations portal, or call +91 7711000222 with your booking reference.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">What are check-in and check-out times?</button></h3>
+                <div id="f2" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Standard times vary by property and appear on your confirmation. Early check-in or late check-out may be arranged subject to availability.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">Do you offer corporate rates?</button></h3>
+                <div id="f3" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Yes. Choose "Corporate stays" in the form and our sales team will respond with tailored corporate options.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4">How do I become a member?</button></h3>
+                <div id="f4" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Joining is free. <button type="button" class="link-btn text-orchid fw-semibold" data-member>Sign up here</button> to unlock member rates and earn points.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/hotels-index.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,672 @@
+{
+  "hotel-royal-orchid-bangalore": [
+    {
+      "role": "primary",
+      "label": "Aerial twilight view",
+      "src": "assets/img/hotels/hotel-royal-orchid-bangalore/00-primary.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-bangalore/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1080,
+      "thumbWidth": 760,
+      "thumbHeight": 547
+    },
+    {
+      "role": "room",
+      "label": "Presidential Suite",
+      "src": "assets/img/hotels/hotel-royal-orchid-bangalore/01-room.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-bangalore/01-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Executive Suite",
+      "src": "assets/img/hotels/hotel-royal-orchid-bangalore/02-room.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-bangalore/02-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Deluxe King Room",
+      "src": "assets/img/hotels/hotel-royal-orchid-bangalore/03-room.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-bangalore/03-room-sm.webp",
+      "width": 1500,
+      "height": 1045,
+      "thumbWidth": 760,
+      "thumbHeight": 529
+    },
+    {
+      "role": "room",
+      "label": "Premier Garden View Room",
+      "src": "assets/img/hotels/hotel-royal-orchid-bangalore/04-room.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-bangalore/04-room-sm.webp",
+      "width": 1500,
+      "height": 1001,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    }
+  ],
+  "hotel-royal-orchid-jaipur": [
+    {
+      "role": "primary",
+      "label": "Plunge Pool Suite",
+      "src": "assets/img/hotels/hotel-royal-orchid-jaipur/00-primary.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-jaipur/00-primary-sm.webp",
+      "width": 1168,
+      "height": 876,
+      "thumbWidth": 760,
+      "thumbHeight": 570
+    },
+    {
+      "role": "gallery",
+      "label": "Rooftop Pool",
+      "src": "assets/img/hotels/hotel-royal-orchid-jaipur/01-gallery.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-jaipur/01-gallery-sm.webp",
+      "width": 1141,
+      "height": 717,
+      "thumbWidth": 760,
+      "thumbHeight": 478
+    },
+    {
+      "role": "gallery",
+      "label": "Hotel Facade",
+      "src": "assets/img/hotels/hotel-royal-orchid-jaipur/02-gallery.webp",
+      "thumb": "assets/img/hotels/hotel-royal-orchid-jaipur/02-gallery-sm.webp",
+      "width": 876,
+      "height": 1168,
+      "thumbWidth": 760,
+      "thumbHeight": 1013
+    }
+  ],
+  "laxminarayan-palace-resort-vadodara": [
+    {
+      "role": "primary",
+      "label": "Palace Facade & Pool",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/00-primary.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1125,
+      "thumbWidth": 760,
+      "thumbHeight": 570
+    },
+    {
+      "role": "gallery",
+      "label": "Aerial Palace View",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/01-gallery.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/01-gallery-sm.webp",
+      "width": 1500,
+      "height": 1125,
+      "thumbWidth": 760,
+      "thumbHeight": 570
+    },
+    {
+      "role": "gallery",
+      "label": "Courtyard Swimming Pool",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/02-gallery.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/02-gallery-sm.webp",
+      "width": 1500,
+      "height": 1125,
+      "thumbWidth": 760,
+      "thumbHeight": 570
+    },
+    {
+      "role": "room",
+      "label": "Deluxe King Room",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/03-room.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/03-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Superior King Room",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/04-room.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/04-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Royal Living Suite",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/05-room.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/05-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Four-Poster Heritage Suite",
+      "src": "assets/img/hotels/laxminarayan-palace-resort-vadodara/06-room.webp",
+      "thumb": "assets/img/hotels/laxminarayan-palace-resort-vadodara/06-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    }
+  ],
+  "regenta-central-grand-exotica-pune": [
+    {
+      "role": "primary",
+      "label": "Hotel Entrance",
+      "src": "assets/img/hotels/regenta-central-grand-exotica-pune/00-primary.webp",
+      "thumb": "assets/img/hotels/regenta-central-grand-exotica-pune/00-primary-sm.webp",
+      "width": 1366,
+      "height": 984,
+      "thumbWidth": 760,
+      "thumbHeight": 547
+    }
+  ],
+  "regenta-central-hotel-convention-centre-nagpur": [
+    {
+      "role": "primary",
+      "label": "Hotel Exterior",
+      "src": "assets/img/hotels/regenta-central-hotel-convention-centre-nagpur/00-primary.webp",
+      "thumb": "assets/img/hotels/regenta-central-hotel-convention-centre-nagpur/00-primary-sm.webp",
+      "width": 1024,
+      "height": 720,
+      "thumbWidth": 760,
+      "thumbHeight": 534
+    }
+  ],
+  "regenta-central-imperial-candolim": [
+    {
+      "role": "primary",
+      "label": "Hotel Exterior at Dusk",
+      "src": "assets/img/hotels/regenta-central-imperial-candolim/00-primary.webp",
+      "thumb": "assets/img/hotels/regenta-central-imperial-candolim/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1060,
+      "thumbWidth": 760,
+      "thumbHeight": 537
+    },
+    {
+      "role": "room",
+      "label": "Deluxe Room",
+      "src": "assets/img/hotels/regenta-central-imperial-candolim/01-room.webp",
+      "thumb": "assets/img/hotels/regenta-central-imperial-candolim/01-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Club Room",
+      "src": "assets/img/hotels/regenta-central-imperial-candolim/02-room.webp",
+      "thumb": "assets/img/hotels/regenta-central-imperial-candolim/02-room-sm.webp",
+      "width": 1500,
+      "height": 934,
+      "thumbWidth": 760,
+      "thumbHeight": 473
+    },
+    {
+      "role": "room",
+      "label": "Imperial Suite",
+      "src": "assets/img/hotels/regenta-central-imperial-candolim/03-room.webp",
+      "thumb": "assets/img/hotels/regenta-central-imperial-candolim/03-room-sm.webp",
+      "width": 1500,
+      "height": 991,
+      "thumbWidth": 760,
+      "thumbHeight": 502
+    },
+    {
+      "role": "gallery",
+      "label": "Courtyard Pool",
+      "src": "assets/img/hotels/regenta-central-imperial-candolim/04-gallery.webp",
+      "thumb": "assets/img/hotels/regenta-central-imperial-candolim/04-gallery-sm.webp",
+      "width": 1500,
+      "height": 2250,
+      "thumbWidth": 760,
+      "thumbHeight": 1140
+    }
+  ],
+  "regenta-resorts-sakleshpur": [
+    {
+      "role": "primary",
+      "label": "Forest Veranda",
+      "src": "assets/img/hotels/regenta-resorts-sakleshpur/00-primary.webp",
+      "thumb": "assets/img/hotels/regenta-resorts-sakleshpur/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Timber Cottage Suite",
+      "src": "assets/img/hotels/regenta-resorts-sakleshpur/01-room.webp",
+      "thumb": "assets/img/hotels/regenta-resorts-sakleshpur/01-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Cottage Room",
+      "src": "assets/img/hotels/regenta-resorts-sakleshpur/02-room.webp",
+      "thumb": "assets/img/hotels/regenta-resorts-sakleshpur/02-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Garden View Room",
+      "src": "assets/img/hotels/regenta-resorts-sakleshpur/03-room.webp",
+      "thumb": "assets/img/hotels/regenta-resorts-sakleshpur/03-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "gallery",
+      "label": "Hillside Exterior",
+      "src": "assets/img/hotels/regenta-resorts-sakleshpur/04-gallery.webp",
+      "thumb": "assets/img/hotels/regenta-resorts-sakleshpur/04-gallery-sm.webp",
+      "width": 1500,
+      "height": 1813,
+      "thumbWidth": 760,
+      "thumbHeight": 919
+    }
+  ],
+  "regenta-suites-gurugram": [
+    {
+      "role": "primary",
+      "label": "Exterior at Twilight",
+      "src": "assets/img/hotels/regenta-suites-gurugram/00-primary.webp",
+      "thumb": "assets/img/hotels/regenta-suites-gurugram/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Suite Living Room",
+      "src": "assets/img/hotels/regenta-suites-gurugram/01-room.webp",
+      "thumb": "assets/img/hotels/regenta-suites-gurugram/01-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Terrace Suite Bedroom",
+      "src": "assets/img/hotels/regenta-suites-gurugram/02-room.webp",
+      "thumb": "assets/img/hotels/regenta-suites-gurugram/02-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "gallery",
+      "label": "Private Terrace",
+      "src": "assets/img/hotels/regenta-suites-gurugram/03-gallery.webp",
+      "thumb": "assets/img/hotels/regenta-suites-gurugram/03-gallery-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    }
+  ],
+  "royal-orchid-beach-resort-spa-goa": [
+    {
+      "role": "primary",
+      "label": "Beachfront Lawns & Resort",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1096,
+      "thumbWidth": 760,
+      "thumbHeight": 555
+    },
+    {
+      "role": "gallery",
+      "label": "Lagoon Pool Aerial",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/01-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/01-gallery-sm.webp",
+      "width": 1500,
+      "height": 1096,
+      "thumbWidth": 760,
+      "thumbHeight": 555
+    },
+    {
+      "role": "room",
+      "label": "Deluxe Garden Room",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/02-room-sm.webp",
+      "width": 1500,
+      "height": 953,
+      "thumbWidth": 760,
+      "thumbHeight": 483
+    },
+    {
+      "role": "room",
+      "label": "Balcony Suite",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/03-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/03-room-sm.webp",
+      "width": 1500,
+      "height": 886,
+      "thumbWidth": 760,
+      "thumbHeight": 449
+    },
+    {
+      "role": "room",
+      "label": "Club Room",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/04-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/04-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Terrace Room",
+      "src": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/05-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-beach-resort-spa-goa/05-room-sm.webp",
+      "width": 1500,
+      "height": 851,
+      "thumbWidth": 760,
+      "thumbHeight": 431
+    }
+  ],
+  "royal-orchid-brindavan-garden-palace-spa-mysore": [
+    {
+      "role": "primary",
+      "label": "Illuminated Palace & Brindavan Gardens",
+      "src": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1500,
+      "thumbWidth": 760,
+      "thumbHeight": 760
+    },
+    {
+      "role": "gallery",
+      "label": "Palace Facade & Lawns",
+      "src": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/01-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/01-gallery-sm.webp",
+      "width": 1500,
+      "height": 1500,
+      "thumbWidth": 760,
+      "thumbHeight": 760
+    },
+    {
+      "role": "room",
+      "label": "Heritage King Room",
+      "src": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/02-room-sm.webp",
+      "width": 1280,
+      "height": 854,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Palace King Suite",
+      "src": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/03-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/03-room-sm.webp",
+      "width": 1280,
+      "height": 853,
+      "thumbWidth": 760,
+      "thumbHeight": 506
+    },
+    {
+      "role": "room",
+      "label": "Queen Heritage Room",
+      "src": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/04-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-brindavan-garden-palace-spa-mysore/04-room-sm.webp",
+      "width": 1280,
+      "height": 854,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    }
+  ],
+  "royal-orchid-central-kireeti-hampi": [
+    {
+      "role": "primary",
+      "label": "Hotel Dusk Facade",
+      "src": "assets/img/hotels/royal-orchid-central-kireeti-hampi/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-kireeti-hampi/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1104,
+      "thumbWidth": 760,
+      "thumbHeight": 560
+    },
+    {
+      "role": "gallery",
+      "label": "Lawns & Exterior",
+      "src": "assets/img/hotels/royal-orchid-central-kireeti-hampi/01-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-kireeti-hampi/01-gallery-sm.webp",
+      "width": 1500,
+      "height": 1141,
+      "thumbWidth": 760,
+      "thumbHeight": 578
+    },
+    {
+      "role": "room",
+      "label": "Presidential Suite",
+      "src": "assets/img/hotels/royal-orchid-central-kireeti-hampi/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-kireeti-hampi/02-room-sm.webp",
+      "width": 1500,
+      "height": 941,
+      "thumbWidth": 760,
+      "thumbHeight": 477
+    },
+    {
+      "role": "room",
+      "label": "Junior Suite",
+      "src": "assets/img/hotels/royal-orchid-central-kireeti-hampi/03-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-kireeti-hampi/03-room-sm.webp",
+      "width": 1200,
+      "height": 901,
+      "thumbWidth": 760,
+      "thumbHeight": 571
+    },
+    {
+      "role": "room",
+      "label": "Deluxe Room",
+      "src": "assets/img/hotels/royal-orchid-central-kireeti-hampi/04-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-kireeti-hampi/04-room-sm.webp",
+      "width": 1500,
+      "height": 789,
+      "thumbWidth": 760,
+      "thumbHeight": 400
+    }
+  ],
+  "royal-orchid-central-pune": [
+    {
+      "role": "primary",
+      "label": "Rooftop Poolside & Cabanas",
+      "src": "assets/img/hotels/royal-orchid-central-pune/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-pune/00-primary-sm.webp",
+      "width": 1300,
+      "height": 698,
+      "thumbWidth": 760,
+      "thumbHeight": 408
+    },
+    {
+      "role": "gallery",
+      "label": "Hotel Facade & Pool",
+      "src": "assets/img/hotels/royal-orchid-central-pune/01-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-pune/01-gallery-sm.webp",
+      "width": 1200,
+      "height": 1060,
+      "thumbWidth": 760,
+      "thumbHeight": 671
+    },
+    {
+      "role": "room",
+      "label": "Superior Room",
+      "src": "assets/img/hotels/royal-orchid-central-pune/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-pune/02-room-sm.webp",
+      "width": 1400,
+      "height": 735,
+      "thumbWidth": 760,
+      "thumbHeight": 399
+    }
+  ],
+  "royal-orchid-central-bangalore": [
+    {
+      "role": "primary",
+      "label": "Wood-Paneled Dining Lounge",
+      "src": "assets/img/hotels/royal-orchid-central-bangalore/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-bangalore/00-primary-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Club Room",
+      "src": "assets/img/hotels/royal-orchid-central-bangalore/01-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-bangalore/01-room-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "gallery",
+      "label": "Executive Bath",
+      "src": "assets/img/hotels/royal-orchid-central-bangalore/02-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-central-bangalore/02-gallery-sm.webp",
+      "width": 1500,
+      "height": 1114,
+      "thumbWidth": 760,
+      "thumbHeight": 565
+    }
+  ],
+  "royal-orchid-metropole-mysuru": [
+    {
+      "role": "primary",
+      "label": "Heritage Facade",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/00-primary-sm.webp",
+      "width": 1500,
+      "height": 750,
+      "thumbWidth": 760,
+      "thumbHeight": 380
+    },
+    {
+      "role": "dining",
+      "label": "Colonial Veranda Dining",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/01-dining.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/01-dining-sm.webp",
+      "width": 1500,
+      "height": 1000,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Heritage Four-Poster Room",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/02-room-sm.webp",
+      "width": 1500,
+      "height": 1065,
+      "thumbWidth": 760,
+      "thumbHeight": 540
+    },
+    {
+      "role": "room",
+      "label": "Maharaja Suite",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/03-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/03-room-sm.webp",
+      "width": 1500,
+      "height": 1001,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "room",
+      "label": "Deluxe Heritage Room",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/04-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/04-room-sm.webp",
+      "width": 1500,
+      "height": 923,
+      "thumbWidth": 760,
+      "thumbHeight": 468
+    },
+    {
+      "role": "gallery",
+      "label": "Colonnade Entrance",
+      "src": "assets/img/hotels/royal-orchid-metropole-mysuru/05-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-metropole-mysuru/05-gallery-sm.webp",
+      "width": 1500,
+      "height": 1500,
+      "thumbWidth": 760,
+      "thumbHeight": 760
+    }
+  ],
+  "royal-orchid-resort-convention-centre-bangalore": [
+    {
+      "role": "primary",
+      "label": "Resort Entrance & Palms",
+      "src": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/00-primary.webp",
+      "thumb": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/00-primary-sm.webp",
+      "width": 1500,
+      "height": 923,
+      "thumbWidth": 760,
+      "thumbHeight": 468
+    },
+    {
+      "role": "room",
+      "label": "Executive Cottage Suite",
+      "src": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/01-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/01-room-sm.webp",
+      "width": 1500,
+      "height": 1004,
+      "thumbWidth": 760,
+      "thumbHeight": 508
+    },
+    {
+      "role": "room",
+      "label": "Deluxe Room",
+      "src": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/02-room.webp",
+      "thumb": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/02-room-sm.webp",
+      "width": 1500,
+      "height": 1001,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "gallery",
+      "label": "Private Garden Patio",
+      "src": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/03-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/03-gallery-sm.webp",
+      "width": 1500,
+      "height": 1001,
+      "thumbWidth": 760,
+      "thumbHeight": 507
+    },
+    {
+      "role": "gallery",
+      "label": "Cottages by the Pond",
+      "src": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/04-gallery.webp",
+      "thumb": "assets/img/hotels/royal-orchid-resort-convention-centre-bangalore/04-gallery-sm.webp",
+      "width": 1500,
+      "height": 2249,
+      "thumbWidth": 760,
+      "thumbHeight": 1140
+    }
+  ]
+}
