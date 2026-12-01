@@ -520,6 +520,7 @@
     show(0);
     startAuto();
 
+    renderHospitalityShowcase();
     renderBrands();
     renderMosaic();
 
@@ -533,6 +534,145 @@
     ];
     const featured = flagshipIds.map((id) => hotelById[id]).filter(Boolean);
     $('#featuredHotels').innerHTML = featured.map(hotelCard).join('');
+  }
+
+  function renderHospitalityShowcase() {
+    const section = $('#hospitalityShowcase');
+    const track = $('#hospTrack');
+    const carousel = $('[data-hosp-carousel]', section || document);
+    if (!section || !track || !carousel) return;
+
+    const items = [
+      { id: 'business', label: 'Business', sub: 'Business Hotels', image: 'assets/img/editorial/hero-bangalore-hrob.webp', alt: 'Hotel Royal Orchid Bengaluru illuminated facade for business stays' },
+      { id: 'leisure', label: 'Leisure', sub: 'Holiday Destinations', image: 'assets/img/editorial/hero-goa-lagoon.webp', alt: 'Poolside lagoon retreat for holiday escapes in Goa' },
+      { id: 'wedding', label: 'Wedding', sub: 'Wedding Destinations', image: RCH.img('wedding4', 900), alt: 'Floral chandeliers and warm lighting for destination weddings' },
+      { id: 'wildlife', label: 'Wildlife', sub: 'Wildlife Parks', image: RCH.img('corbett', 900), alt: 'Bengal tiger in wilderness near our safari resorts' },
+      { id: 'spiritual', label: 'Spiritual', sub: 'Religious Sites', image: RCH.img('amritsar', 900), alt: 'Sacred temple architecture illuminated at dusk' },
+      { id: 'historical', label: 'Historic', sub: 'Historic Sites', image: 'assets/img/editorial/hero-metropole-mysore.webp', alt: 'Heritage colonnades of Royal Orchid Metropole, Mysore' }
+    ];
+
+    track.innerHTML = items.map((item, idx) => `
+      <a class="hosp-card" href="destinations.html?type=${item.id}" style="--hosp-delay: ${Math.min(idx, 4) * 75}ms">
+        <div class="hosp-media">
+          <img src="${item.image}" alt="${esc(item.alt)}" width="480" height="640" loading="${idx < 5 ? 'eager' : 'lazy'}">
+        </div>
+        <div class="hosp-card-body">
+          <span class="hosp-card-label">${esc(item.label)}</span>
+          <span class="hosp-card-accent" aria-hidden="true"></span>
+          <span class="hosp-card-sub">Explore ${esc(item.sub)} <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+        </div>
+      </a>`).join('');
+
+    const viewport = $('.hosp-viewport', carousel);
+    const prevBtn = $('[data-hosp-prev]', carousel);
+    const nextBtn = $('[data-hosp-next]', carousel);
+    const cards = $$('.hosp-card', track);
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let current = 0;
+    let autoTimer = null;
+    let inViewport = false;
+
+    const getMetrics = () => {
+      if (!cards.length || !viewport) return { step: 0, maxIndex: 0 };
+      const gap = parseFloat(getComputedStyle(track).gap) || 16;
+      const cardWidth = cards[0].getBoundingClientRect().width;
+      const step = cardWidth + gap;
+      const visible = Math.max(1, Math.floor((viewport.clientWidth + gap + 2) / step));
+      return { step, maxIndex: Math.max(0, cards.length - visible) };
+    };
+
+    const applySlide = () => {
+      const { step, maxIndex } = getMetrics();
+      if (current > maxIndex) current = maxIndex;
+      if (current < 0) current = 0;
+      const offset = current * step;
+      track.style.transform = offset ? `translate3d(-${offset}px, 0, 0)` : 'translate3d(0, 0, 0)';
+    };
+
+    const go = (delta) => {
+      const { maxIndex } = getMetrics();
+      if (!maxIndex) return;
+      current = current + delta;
+      if (current < 0) current = maxIndex;
+      else if (current > maxIndex) current = 0;
+      applySlide();
+    };
+
+    const stopAuto = () => {
+      clearInterval(autoTimer);
+      autoTimer = null;
+    };
+
+    const startAuto = () => {
+      stopAuto();
+      if (reduceMotion || !inViewport) return;
+      autoTimer = setInterval(() => go(1), 5500);
+    };
+
+    prevBtn?.addEventListener('click', () => { go(-1); stopAuto(); });
+    nextBtn?.addEventListener('click', () => { go(1); stopAuto(); });
+
+    carousel.addEventListener('mouseenter', stopAuto);
+    carousel.addEventListener('mouseleave', startAuto);
+    carousel.addEventListener('focusin', stopAuto);
+    carousel.addEventListener('focusout', (e) => {
+      if (!carousel.contains(e.relatedTarget)) startAuto();
+    });
+
+    carousel.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); stopAuto(); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); stopAuto(); }
+    });
+
+    let touchStartX = 0;
+    let touchDeltaX = 0;
+    viewport?.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+      touchDeltaX = 0;
+      stopAuto();
+    }, { passive: true });
+    viewport?.addEventListener('touchmove', (e) => {
+      touchDeltaX = e.touches[0].clientX - touchStartX;
+    }, { passive: true });
+    viewport?.addEventListener('touchend', () => {
+      if (Math.abs(touchDeltaX) > 40) go(touchDeltaX < 0 ? 1 : -1);
+      startAuto();
+    });
+
+    window.addEventListener('resize', applySlide, { passive: true });
+    applySlide();
+
+    const revealSection = () => {
+      section.classList.remove('is-pending');
+      section.classList.add('is-visible');
+      setTimeout(() => section.classList.add('is-revealed'), 900);
+    };
+
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      const rect = section.getBoundingClientRect();
+      if (rect.top > window.innerHeight * 0.94) {
+        section.classList.add('is-pending');
+      } else {
+        revealSection();
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          inViewport = entry.isIntersecting;
+          if (entry.isIntersecting) {
+            revealSection();
+            startAuto();
+          } else {
+            stopAuto();
+          }
+        });
+      }, { threshold: 0.16 });
+      io.observe(section);
+    } else {
+      inViewport = true;
+      revealSection();
+    }
   }
 
   function renderMosaic() {
